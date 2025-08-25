@@ -67,3 +67,4 @@ Simply open [Lovable](https://lovable.dev/projects/6e1af558-6be6-4a30-b2c5-569e0
 ## I want to use a custom domain - is that possible?
 
 We don't support custom domains (yet). If you want to deploy your project under your own domain then we recommend using Netlify. Visit our docs for more details: [Custom domains](https://docs.lovable.dev/tips-tricks/custom-domain/)
+# foodapp
