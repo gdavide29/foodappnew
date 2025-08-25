@@ -1,14 +1,14 @@
-
 import { Layout } from "@/components/Layout";
 import { QuickAdd } from "@/components/home/QuickAdd";
 import { ProgressCard } from "@/components/home/ProgressCard";
 import { RecentMeals } from "@/components/home/RecentMeals";
+import { MealRecommendations } from "@/components/home/MealRecommendations";
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
 import { Camera } from "lucide-react";
 import { useIsMobile } from "@/hooks/use-mobile";
-import { AddMealDialog } from "@/components/home/AddMealDialog";
+import { FeatureNotAvailable } from "@/components/FeatureNotAvailable";
 
 const Index = () => {
   const { toast } = useToast();
@@ -59,7 +59,8 @@ const Index = () => {
           </div>
           
           {isMobile && (
-            <AddMealDialog
+            <FeatureNotAvailable
+              featureName="Quick photo capture"
               trigger={
                 <Button size="icon" className="rounded-full bg-brand-primary hover:bg-brand-primary/90">
                   <Camera className="h-5 w-5" />
@@ -79,6 +80,10 @@ const Index = () => {
           <div className="col-span-1">
             <RecentMeals />
           </div>
+        </div>
+        
+        <div className="mt-8">
+          <MealRecommendations />
         </div>
       </div>
     </Layout>

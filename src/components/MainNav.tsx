@@ -1,6 +1,5 @@
-
 import { Link } from "react-router-dom";
-import { Home, BookOpen, PieChart, User } from "lucide-react";
+import { Home, BookOpen, PieChart, User, ShoppingCart } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { useLocation } from "react-router-dom";
@@ -27,6 +26,12 @@ export function MainNav() {
       href: "/nutrition",
       icon: <PieChart className="h-5 w-5" />,
       active: location.pathname === "/nutrition"
+    },
+    {
+      title: "Shopping List",
+      href: "/shopping-list",
+      icon: <ShoppingCart className="h-5 w-5" />,
+      active: location.pathname === "/shopping-list"
     },
     {
       title: "Profile",

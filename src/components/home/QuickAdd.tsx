@@ -1,8 +1,9 @@
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Camera, Barcode, Search, PlusCircle } from "lucide-react";
+import { Camera, PlusCircle } from "lucide-react";
 import { AddMealDialog } from "./AddMealDialog";
+import { FeatureNotAvailable } from "@/components/FeatureNotAvailable";
 
 export function QuickAdd() {
   return (
@@ -13,8 +14,8 @@ export function QuickAdd() {
       </CardHeader>
       <CardContent>
         <div className="grid grid-cols-2 gap-2">
-          <AddMealDialog 
-            type="camera"
+          <FeatureNotAvailable 
+            featureName="Photo recognition"
             trigger={
               <Button className="w-full bg-brand-primary hover:bg-brand-primary/90 h-auto py-6 flex flex-col items-center gap-2">
                 <Camera className="h-6 w-6" />
@@ -22,33 +23,13 @@ export function QuickAdd() {
               </Button>
             }
           />
-          
-          <AddMealDialog 
-            type="barcode"
-            trigger={
-              <Button variant="outline" className="w-full h-auto py-6 flex flex-col items-center gap-2">
-                <Barcode className="h-6 w-6" />
-                <span>Scan Barcode</span>
-              </Button>
-            }
-          />
-          
-          <AddMealDialog 
-            type="search"
-            trigger={
-              <Button variant="outline" className="w-full h-auto py-6 flex flex-col items-center gap-2">
-                <Search className="h-6 w-6" />
-                <span>Search Food</span>
-              </Button>
-            }
-          />
-          
+
           <AddMealDialog 
             type="custom"
             trigger={
               <Button variant="outline" className="w-full h-auto py-6 flex flex-col items-center gap-2">
                 <PlusCircle className="h-6 w-6" />
-                <span>Custom Meal</span>
+                <span>Add Manually</span>
               </Button>
             }
           />
